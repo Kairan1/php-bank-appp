@@ -30,14 +30,14 @@ if ($db_user['role'] !== "admin") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Documents</title>
 </head>
 
 <body>
     <?php include "../components/navbar.html" ?>
     <main>
         <h1>Welcome, <?php echo "$db_user[first_name] $db_user[last_name]" ?></h1>
-        <h1>All users</h1>
+        <h1>All our users</h1>
     </main>
 </body>
 
